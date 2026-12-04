@@ -168,3 +168,25 @@ maintain, no new data source.
   is the top of the season standings, labelled as such — not a projection.
 - **Cut line.** Favorites who miss the cut should read `MC` rather than silently vanish from
   the card on Saturday.
+
+## Where this stands (end of 2026-12-03)
+
+Built and live as **build 7**: PGA, LPGA and DP World, leaderboard cards, two strokes per tier,
+per-player stars, "Between rounds", ties extended at the cut.
+
+**Open, in priority order:**
+
+1. **Zane reported a golf card "still says upcoming"** and went to bed before we could pin it
+   down. Either he was on a cached build (7 had just shipped) or — more likely — he means the
+   shared `<h2>Upcoming</h2>` section heading, which was never changed: only the card's own
+   status line reads "Between rounds". Ask him before touching anything.
+2. **Match play.** Ryder Cup, Presidents Cup, Solheim and the match-play events are holes up,
+   not strokes, so they need their own tier rule. A handful of weeks a year.
+3. **Missed cut.** `parsePlayer` already reads MC/WD/DQ out of the competitor status, but no
+   live payload has carried one yet, so the format is unconfirmed.
+4. **DP World data lag — watch this.** On 2026-12-04 at 05:30 UTC ESPN still reported the
+   Australian Open as "Round 1 - Play Complete" while it was 4:30pm Friday in Sydney and round
+   2 had been underway for hours. If that tour is reliably a round behind, the card is stale
+   more often than it is right, and keeping the tour may not be worth it.
+5. **Korn Ferry (`ntw`) and PGA Tour Champions (`champions-tour`)** both return good data.
+   Offered and declined for now; adding either is a one-line registry entry.
