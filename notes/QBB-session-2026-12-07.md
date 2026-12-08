@@ -82,3 +82,33 @@ orders tied games against each other. This expansion made it four times bigger: 
 leagues and four hockey, where there were three and one. The intended fix is a within-tier
 discriminator from the moneyline-implied probability, but **none of the leagues added today is
 priced**, so those need something else again.
+
+## End of night: hockey and soccer off by default
+
+Zane's call. He is **not worried about the Tier 1 flood** — it only bites somebody who turns
+those leagues on — so the fix is for the default not to walk into it rather than to solve it.
+
+A fresh install now starts on ten: NFL, college football, NBA, men's and women's college
+basketball, WNBA, MLB and the three golf tours.
+
+The part worth remembering is what happens to an install that already exists. Changing
+`LEAGUE_DEFAULT` alone changes nothing for anybody running the app, because their list is
+saved; overwriting a saved list throws away a real choice. So a saved list that matches the
+PREVIOUS default exactly — which means nobody ever touched it — follows the default forward,
+and one that differs by a single league is left alone. Versioned under `leagues_v`, and any
+save from Settings opts out permanently. All three paths verified. Build 24.
+
+## And the App Store direction changed
+
+**Not push notifications — a home screen widget showing the top 5 games.** That settles more
+than it looks: a WidgetKit extension cannot run a web view, so the tier rules and the ordering
+have to exist in Swift and be shared through an App Group. A wrapped web view was already a
+guideline 4.2 risk; this removes it as an option, and it removes the server that push would
+have needed.
+
+The constraint to put to him first: **a widget is not live.** WidgetKit refreshes on a daily
+budget, roughly every 15-30 minutes, which sits awkwardly with an app whose premise is what is
+worth watching *right now*. Live Activities do update in near-real-time but cover one ongoing
+event, not a list. Decide what a stale top 5 should look like before building it.
+
+The ESPN data licence is still the thing to settle before any of it.
