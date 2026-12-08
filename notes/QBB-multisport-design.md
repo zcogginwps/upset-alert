@@ -49,6 +49,16 @@ Everything else in the two handoffs.
 
 ## 2. League catalog — verified ESPN slugs
 
+> **Status, 2026-12-07.** All of Tier A and most of Tier B and C shipped, taking the app to
+> **39 leagues**. Everything below is still the record of what was surveyed; what actually
+> went in, and what was deliberately left out and why, is in the QBB README's "What it does".
+> Short version: all of Tier A; from Tier B everything except Liga MX and the non-US additions;
+> from Tier C golf (already in) plus ATP and WTA; from Tier D the two extra golf tours and the
+> three lacrosse leagues. Racing and UFC need engines the app does not have — racing has no
+> margin at all, only position and gap. Euroleague returns zero games on every date tried and
+> the FIFA Club World Cup is frozen on season 2025, so both are out despite a 200.
+
+
 Endpoint pattern, no key, `access-control-allow-origin: *`:
 
 ```

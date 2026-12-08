@@ -1,0 +1,50 @@
+# QBB — 2026-12-07: the rest of the leagues
+
+Build 21. QBB went from 14 leagues to **39**, across nine sports instead of six.
+
+## What Zane chose
+
+Asked to "input the rest of the leagues we had discussed", and to confirm the list first. From
+the three questions put to him:
+
+- **Soccer trimmed** to the big ones (Europa, Conference, the top five European leagues, NWSL,
+  both NCAA), and **non-US leagues skipped for every other sport**. That dropped Liga MX, the
+  EFL Championship, the FA and EFL Cups, the Nations League, Eredivisie, Primeira Liga, the
+  Scottish Premiership, the Saudi Pro League, Copa Libertadores, the NBL and the AFL.
+- **Volleyball yes, AFL no.**
+- **Tennis built now**, racing and UFC left out.
+
+USL Championship is the one borderline call — a US league but second-division, so the soccer
+trim dropped it. Flagged to him; he did not ask for it back.
+
+## What was measured rather than assumed
+
+| Thing | Measurement | Result |
+|---|---|---|
+| Lacrosse tier unit | 2026 final margins: men's college sd 4.42 (n=569), women's 5.03 (n=1,156), PLL 3.32 (n=43) against MLB's 3.00 at unit 2 | 3 goals in college, 2 in the PLL. The design doc's "two, like baseball" was wrong. |
+| Volleyball blowout | 45% of 4,561 NCAA women's matches are 3-0 | A sweep is not enough; every set also won by 7+, which is 5.9% |
+| Volleyball comeback | lost the first two sets and won | 3.3% |
+| Tennis blowout | 1,881 ATP and WTA matches, four 2026 Grand Slam days | every set by 4+ games = 5.5%; 5 gave 1.2% and 3 gave 16.5% |
+| Tennis comeback | two sets down and won | 0.9% — rarer than volleyball, correctly, since most tennis is best of three |
+| Blowout thresholds for the nine unpriced leagues | 95th percentile of each league's own 2026 margins | 2.5–9.1% across all of them, vs 34.5% for women's lacrosse at the sport's default |
+
+## The three bugs this turned up
+
+1. **`odds: [null]`** from the European soccer feeds threw inside `pickOddsItem` and failed the
+   whole league's fetch. La Liga, Serie A, the Bundesliga, Ligue 1 and women's college soccer
+   returned nothing at all until it was filtered.
+2. **`dates=` filters tennis by EVENT**, so asking for one day of the US Open returned every
+   match of the fortnight — 190 across fifteen days. Filtered per match afterwards.
+3. **Blowout win was dead** in every unpriced league, the same shape as the golf bug on
+   2026-12-05: the test needs a line, those leagues have none, so it returned false forever.
+
+## Left open, deliberately
+
+- **Women's college basketball's blowout win has never fired** either, for the same reason, and
+  was left alone. Its 95th-percentile margin is a **57-point** win — correct for that league and
+  absurd on a card. Zane's call.
+- **A Grand Slam day is a lot of cards.** Round one of the US Open is 64 men's singles matches
+  and they are all real. The draw chips and the TV filter are what cut it down; no round filter
+  was added.
+- **Missed-cut format** in golf is still unconfirmed — no live payload has carried one.
+- **Baseball's Late Close Game** bases diamond has still never met a live game.
