@@ -51,3 +51,34 @@ trim dropped it. Flagged to him; he did not ask for it back.
   was added.
 - **Missed-cut format** in golf is still unconfirmed — no live payload has carried one.
 - **Baseball's Late Close Game** bases diamond has still never met a live game.
+
+## Later the same day: two follow-ups
+
+**Blowout win turned on for women's college basketball**, at 45 points rather than the 57
+first quoted. That 57 came from a three-week November sample; non-conference play averages a
+21.8-point margin against conference play's 13.8. Full 2026 season, n=5,141: p95 is 46, and 57
+would have fired on 2.2%. Forty-five is 6.6%. The same sampling error had reached three of the
+morning's thresholds, which were re-measured over full seasons — the G League moved 35 to 30,
+and both college hockey leagues held. Build 22.
+
+**Basketball's reach divisor anchored to the NCAAM app's 7.** Zane asked whether the reach
+curve was only shrinking as a game went on, or whether it was the hump he designed. It is the
+hump, and both his test cases already behaved — up ten after two minutes is Tier 2, up nine at
+half time is Tier 1 — but reading `qbb-ncaam/app.js` found that five of the six reach constants
+were reproduced exactly by the sd scaling and `div` was not: 7.40 against the original's 7.
+
+`div` controls how fast reach GROWS early, which is the rising side of the hump, so the app was
+tighter than the original through the eleventh to nineteenth minute (Tier 1 limit of 7 points
+at minute 16 rather than 8). Anchored on CAP_AT_FRACTION = 70/148, the original's own meaning.
+NCAAM now reproduces all six constants exactly. Build 23.
+
+That is the fourth time reading the old app first would have saved a correction. The rule holds.
+
+## The biggest thing still open
+
+Soccer and hockey **flood Tier 1** under equal footing — 55-69% and 42.6%, against 17-27% for
+every continuous-margin sport — because a tie is the smallest margin there is and nothing
+orders tied games against each other. This expansion made it four times bigger: twelve soccer
+leagues and four hockey, where there were three and one. The intended fix is a within-tier
+discriminator from the moneyline-implied probability, but **none of the leagues added today is
+priced**, so those need something else again.
