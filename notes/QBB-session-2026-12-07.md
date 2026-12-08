@@ -40,9 +40,12 @@ trim dropped it. Flagged to him; he did not ask for it back.
 
 ## Left open, deliberately
 
-- **Women's college basketball's blowout win has never fired** either, for the same reason, and
-  was left alone. Its 95th-percentile margin is a **57-point** win — correct for that league and
-  absurd on a card. Zane's call.
+- ~~Women's college basketball's blowout win~~ — **resolved the same day.** Zane turned it on.
+  The 57-point figure first quoted was from a three-week November sample and was wrong for the
+  season: non-conference play averages a 21.8-point margin against conference play's 13.8. Over
+  the whole 2026 season (n=5,141) the p95 is 46, and 57 would have fired on 2.2%. Shipped at
+  **45**, which is 5.4%. Lesson for the other thresholds: they are full-season figures, and a
+  three-week sample of a college sport is not one.
 - **A Grand Slam day is a lot of cards.** Round one of the US Open is 64 men's singles matches
   and they are all real. The draw chips and the TV filter are what cut it down; no round filter
   was added.
