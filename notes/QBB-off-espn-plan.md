@@ -1,5 +1,10 @@
 # QBB without ESPN — a plan
 
+> **Status: BACKUP ONLY.** Zane's call, 2026-12-08 — QBB ships on ESPN and this sits on the
+> shelf. Three things would take it off the shelf: Apple invoking guideline 5.2.2 and asking
+> for written authorization, a takedown, or ESPN closing the endpoint. Nothing here is work to
+> start now.
+
 Written 2026-12-08. The question: if QBB goes on the App Store and stops using ESPN's
 undocumented endpoints, what should it actually be?
 
