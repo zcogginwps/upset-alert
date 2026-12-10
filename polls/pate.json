@@ -1,8 +1,8 @@
 {
   "poll": "JP Poll (Josh Pate)",
-  "week": 12,
-  "updated": "2026-11-19",
-  "source": "https://www.on3.com/news/josh-pate-unveils-latest-jp-poll-ahead-of-week-12/",
+  "week": 13,
+  "updated": "2026-11-27",
+  "source": "https://www.on3.com/news/josh-pate-unveils-latest-jp-poll-ahead-of-week-13/",
   "ranks": [
     {
       "rank": 1,
@@ -31,98 +31,98 @@
     },
     {
       "rank": 6,
-      "team": "LSU",
-      "id": "99"
-    },
-    {
-      "rank": 7,
       "team": "Tennessee",
       "id": "2633"
     },
     {
-      "rank": 8,
-      "team": "Ohio State",
-      "id": "194"
-    },
-    {
-      "rank": 9,
+      "rank": 7,
       "team": "Utah",
       "id": "254"
     },
     {
-      "rank": 10,
-      "team": "Indiana",
-      "id": "84"
-    },
-    {
-      "rank": 11,
-      "team": "Wake Forest",
-      "id": "154"
-    },
-    {
-      "rank": 12,
-      "team": "USC",
-      "id": "30"
-    },
-    {
-      "rank": 13,
+      "rank": 8,
       "team": "Oregon",
       "id": "2483"
     },
     {
-      "rank": 14,
-      "team": "BYU",
-      "id": "252"
-    },
-    {
-      "rank": 15,
-      "team": "UCLA",
-      "id": "26"
-    },
-    {
-      "rank": 16,
+      "rank": 9,
       "team": "Texas Tech",
       "id": "2641"
     },
     {
-      "rank": 17,
-      "team": "Ole Miss",
-      "id": "145"
+      "rank": 10,
+      "team": "Wake Forest",
+      "id": "154"
     },
     {
-      "rank": 18,
+      "rank": 11,
+      "team": "Ohio State",
+      "id": "194"
+    },
+    {
+      "rank": 12,
+      "team": "LSU",
+      "id": "99"
+    },
+    {
+      "rank": 13,
+      "team": "Indiana",
+      "id": "84"
+    },
+    {
+      "rank": 14,
+      "team": "USC",
+      "id": "30"
+    },
+    {
+      "rank": 15,
       "team": "Louisville",
       "id": "97"
     },
     {
+      "rank": 16,
+      "team": "UCLA",
+      "id": "26"
+    },
+    {
+      "rank": 17,
+      "team": "BYU",
+      "id": "252"
+    },
+    {
+      "rank": 18,
+      "team": "Ole Miss",
+      "id": "145"
+    },
+    {
       "rank": 19,
-      "team": "Missouri",
-      "id": "142"
-    },
-    {
-      "rank": 20,
-      "team": "Duke",
-      "id": "150"
-    },
-    {
-      "rank": 21,
-      "team": "Kentucky",
-      "id": "96"
-    },
-    {
-      "rank": 22,
       "team": "Iowa",
       "id": "2294"
     },
     {
+      "rank": 20,
+      "team": "Missouri",
+      "id": "142"
+    },
+    {
+      "rank": 21,
+      "team": "Houston",
+      "id": "248"
+    },
+    {
+      "rank": 22,
+      "team": "Oklahoma",
+      "id": "201"
+    },
+    {
       "rank": 23,
-      "team": "Penn State",
-      "id": "213"
+      "team": "Kentucky",
+      "id": "96"
     },
     {
       "rank": 24,
-      "team": "Oklahoma",
-      "id": "201"
+      "team": "Arizona",
+      "id": "12"
     },
     {
       "rank": 25,
