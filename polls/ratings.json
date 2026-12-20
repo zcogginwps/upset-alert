@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09",
+ "updated": "2026-12-20",
  "year": 2026,
  "source": "collegefootballdata.com",
  "polls": {
@@ -165,73 +165,73 @@
      "rank": 1,
      "team": "Georgia",
      "id": "61",
-     "value": 30.8
+     "value": 30.7
     },
     {
      "rank": 2,
      "team": "Notre Dame",
      "id": "87",
-     "value": 28.0
+     "value": 28
     },
     {
      "rank": 3,
-     "team": "Ohio State",
-     "id": "194",
-     "value": 24.5
+     "team": "Texas",
+     "id": "251",
+     "value": 24.8
     },
     {
      "rank": 4,
-     "team": "Texas",
-     "id": "251",
-     "value": 24.4
+     "team": "Ohio State",
+     "id": "194",
+     "value": 24.6
     },
     {
      "rank": 5,
      "team": "Miami",
      "id": "2390",
-     "value": 24.0
+     "value": 23.6
     },
     {
      "rank": 6,
      "team": "Alabama",
      "id": "333",
-     "value": 22.7
+     "value": 22.0
     },
     {
      "rank": 7,
      "team": "Wake Forest",
      "id": "154",
-     "value": 21.4
+     "value": 21.3
     },
     {
      "rank": 8,
-     "team": "Indiana",
-     "id": "84",
-     "value": 21.0
+     "team": "LSU",
+     "id": "99",
+     "value": 20.4
     },
     {
      "rank": 9,
-     "team": "LSU",
-     "id": "99",
-     "value": 20.5
+     "team": "Indiana",
+     "id": "84",
+     "value": 20.2
     },
     {
      "rank": 10,
      "team": "Utah",
      "id": "254",
-     "value": 19.8
+     "value": 20.0
     },
     {
      "rank": 11,
      "team": "Oregon",
      "id": "2483",
-     "value": 19.8
+     "value": 19.7
     },
     {
      "rank": 12,
      "team": "Tennessee",
      "id": "2633",
-     "value": 18.9
+     "value": 18.6
     },
     {
      "rank": 13,
@@ -243,25 +243,25 @@
      "rank": 14,
      "team": "Texas Tech",
      "id": "2641",
-     "value": 17.7
+     "value": 18.3
     },
     {
      "rank": 15,
-     "team": "Iowa",
-     "id": "2294",
-     "value": 17.3
+     "team": "BYU",
+     "id": "252",
+     "value": 17.6
     },
     {
      "rank": 16,
-     "team": "BYU",
-     "id": "252",
-     "value": 16.7
+     "team": "Iowa",
+     "id": "2294",
+     "value": 17.5
     },
     {
      "rank": 17,
      "team": "USC",
      "id": "30",
-     "value": 15.9
+     "value": 16.0
     },
     {
      "rank": 18,
@@ -279,25 +279,25 @@
      "rank": 20,
      "team": "Nebraska",
      "id": "158",
-     "value": 13.6
+     "value": 13.5
     },
     {
      "rank": 21,
-     "team": "Florida",
-     "id": "57",
+     "team": "Arizona",
+     "id": "12",
      "value": 13.3
     },
     {
      "rank": 22,
-     "team": "Arizona",
-     "id": "12",
-     "value": 13.1
+     "team": "Florida",
+     "id": "57",
+     "value": 13.2
     },
     {
      "rank": 23,
      "team": "Missouri",
      "id": "142",
-     "value": 12.3
+     "value": 12.4
     },
     {
      "rank": 24,
@@ -307,9 +307,9 @@
     },
     {
      "rank": 25,
-     "team": "Auburn",
-     "id": "2",
-     "value": 11.6
+     "team": "Houston",
+     "id": "248",
+     "value": 11.7
     }
    ]
   },
@@ -320,103 +320,103 @@
      "rank": 1,
      "team": "Georgia",
      "id": "61",
-     "value": 28.1
+     "value": 28
     },
     {
      "rank": 2,
      "team": "Utah",
      "id": "254",
-     "value": 23.2
+     "value": 23.5
     },
     {
      "rank": 3,
-     "team": "Notre Dame",
-     "id": "87",
-     "value": 22
+     "team": "Texas",
+     "id": "251",
+     "value": 22.3
     },
     {
      "rank": 4,
-     "team": "Alabama",
-     "id": "333",
-     "value": 21.9
+     "team": "Notre Dame",
+     "id": "87",
+     "value": 22.2
     },
     {
      "rank": 5,
-     "team": "Texas",
-     "id": "251",
-     "value": 21.6
+     "team": "Alabama",
+     "id": "333",
+     "value": 21
     },
     {
      "rank": 6,
      "team": "Tennessee",
      "id": "2633",
-     "value": 21.2
+     "value": 20.6
     },
     {
      "rank": 7,
      "team": "LSU",
      "id": "99",
-     "value": 20.6
+     "value": 20.4
     },
     {
      "rank": 8,
-     "team": "Ohio State",
-     "id": "194",
-     "value": 17.9
+     "team": "Iowa",
+     "id": "2294",
+     "value": 18.5
     },
     {
      "rank": 9,
-     "team": "Texas Tech",
-     "id": "2641",
-     "value": 17.7
+     "team": "BYU",
+     "id": "252",
+     "value": 18.2
     },
     {
      "rank": 10,
-     "team": "Iowa",
-     "id": "2294",
-     "value": 17.7
+     "team": "Ohio State",
+     "id": "194",
+     "value": 18.1
     },
     {
      "rank": 11,
-     "team": "BYU",
-     "id": "252",
-     "value": 17.5
+     "team": "Texas Tech",
+     "id": "2641",
+     "value": 17.9
     },
     {
      "rank": 12,
      "team": "Ole Miss",
      "id": "145",
-     "value": 17.4
+     "value": 17.2
     },
     {
      "rank": 13,
      "team": "Wake Forest",
      "id": "154",
-     "value": 16.8
+     "value": 16.7
     },
     {
      "rank": 14,
      "team": "Miami",
      "id": "2390",
-     "value": 16.3
+     "value": 16.4
     },
     {
      "rank": 15,
-     "team": "Indiana",
-     "id": "84",
+     "team": "Oregon",
+     "id": "2483",
      "value": 16.2
     },
     {
      "rank": 16,
-     "team": "Oregon",
-     "id": "2483",
-     "value": 16
+     "team": "Arizona",
+     "id": "12",
+     "value": 15.9
     },
     {
      "rank": 17,
-     "team": "Arizona",
-     "id": "12",
-     "value": 15.6
+     "team": "Indiana",
+     "id": "84",
+     "value": 15.9
     },
     {
      "rank": 18,
@@ -428,43 +428,43 @@
      "rank": 19,
      "team": "Houston",
      "id": "248",
-     "value": 13.9
+     "value": 14.2
     },
     {
      "rank": 20,
      "team": "Oklahoma St",
      "id": "197",
-     "value": 13.3
+     "value": 13.5
     },
     {
      "rank": 21,
-     "team": "Florida",
-     "id": "57",
-     "value": 12.5
+     "team": "Northwestern",
+     "id": "77",
+     "value": 12.8
     },
     {
      "rank": 22,
      "team": "USC",
      "id": "30",
-     "value": 12.4
+     "value": 12.7
     },
     {
      "rank": 23,
-     "team": "Northwestern",
-     "id": "77",
-     "value": 12.4
+     "team": "Baylor",
+     "id": "239",
+     "value": 12.5
     },
     {
      "rank": 24,
-     "team": "Baylor",
-     "id": "239",
-     "value": 12.3
+     "team": "Florida",
+     "id": "57",
+     "value": 12.2
     },
     {
      "rank": 25,
-     "team": "Auburn",
-     "id": "2",
-     "value": 12.2
+     "team": "Missouri",
+     "id": "142",
+     "value": 12.1
     }
    ]
   },
@@ -475,13 +475,13 @@
      "rank": 1,
      "team": "Georgia",
      "id": "61",
-     "value": 2287
+     "value": 2278
     },
     {
      "rank": 2,
      "team": "Notre Dame",
      "id": "87",
-     "value": 2109
+     "value": 2110
     },
     {
      "rank": 3,
@@ -491,27 +491,27 @@
     },
     {
      "rank": 4,
-     "team": "Indiana",
-     "id": "84",
-     "value": 2046
+     "team": "Texas",
+     "id": "251",
+     "value": 2032
     },
     {
      "rank": 5,
      "team": "Wake Forest",
      "id": "154",
-     "value": 2016
+     "value": 2018
     },
     {
      "rank": 6,
-     "team": "Miami",
-     "id": "2390",
-     "value": 1999
+     "team": "Indiana",
+     "id": "84",
+     "value": 2006
     },
     {
      "rank": 7,
-     "team": "Texas",
-     "id": "251",
-     "value": 1996
+     "team": "Miami",
+     "id": "2390",
+     "value": 1995
     },
     {
      "rank": 8,
@@ -521,21 +521,21 @@
     },
     {
      "rank": 9,
-     "team": "Alabama",
-     "id": "333",
-     "value": 1942
-    },
-    {
-     "rank": 10,
      "team": "Utah",
      "id": "254",
      "value": 1937
     },
     {
-     "rank": 11,
+     "rank": 10,
      "team": "Tennessee",
      "id": "2633",
-     "value": 1923
+     "value": 1924
+    },
+    {
+     "rank": 11,
+     "team": "Alabama",
+     "id": "333",
+     "value": 1922
     },
     {
      "rank": 12,
@@ -547,7 +547,7 @@
      "rank": 13,
      "team": "Texas Tech",
      "id": "2641",
-     "value": 1889
+     "value": 1891
     },
     {
      "rank": 14,
@@ -559,7 +559,7 @@
      "rank": 15,
      "team": "Ole Miss",
      "id": "145",
-     "value": 1876
+     "value": 1875
     },
     {
      "rank": 16,
@@ -569,27 +569,27 @@
     },
     {
      "rank": 17,
-     "team": "Louisville",
-     "id": "97",
-     "value": 1814
+     "team": "BYU",
+     "id": "252",
+     "value": 1835
     },
     {
      "rank": 18,
+     "team": "Louisville",
+     "id": "97",
+     "value": 1815
+    },
+    {
+     "rank": 19,
      "team": "Arizona",
      "id": "12",
      "value": 1809
     },
     {
-     "rank": 19,
+     "rank": 20,
      "team": "James Madison",
      "id": "256",
      "value": 1805
-    },
-    {
-     "rank": 20,
-     "team": "BYU",
-     "id": "252",
-     "value": 1800
     },
     {
      "rank": 21,
@@ -607,7 +607,7 @@
      "rank": 23,
      "team": "Oklahoma",
      "id": "201",
-     "value": 1779
+     "value": 1777
     },
     {
      "rank": 24,
